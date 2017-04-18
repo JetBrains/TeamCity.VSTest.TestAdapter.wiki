@@ -30,25 +30,7 @@ The [project file](https://github.com/JetBrains/TeamCity.VSTest.TestAdapter/blob
 </Project>
 ```
 
-Or the [project file](https://github.com/JetBrains/TeamCity.VSTest.TestAdapter/blob/master/Samples/DevTeam.Tests/DevTeam.Tests.csproj) for a some other test engine:
-
-```xml
-<Project Sdk="Microsoft.NET.Sdk">
-...
-  <ItemGroup>
-    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="15.0.0" />
-    <PackageReference Include="DevTeam.TestAdapter" Version="..." />
-    <PackageReference Include="DevTeam.TestFramework" Version="..." />
-    <PackageReference Include="TeamCity.VSTest.TestAdapter" Version="..." />      
-  </ItemGroup>
-...
-</Project>
-```
-
-To configure build project on TeamCity you could use [TeamCity plugin for .NET Core projects](https://github.com/JetBrains/teamcity-dotnet-plugin), like in the following [example](https://teamcity.jetbrains.com/viewType.html?buildTypeId=TeamCityPluginsByJetBrains_TeamCityVSTestTestAdapter_MS_Tests). See more about it [here](https://blog.jetbrains.com/teamcity/2016/11/teamcity-dotnet-core/). Also it is possible to use the others TeamCity build runners like:
-* [MSBuild Runner](https://confluence.jetbrains.com/display/TCD10/MSBuild)
-* [Visual Studio Runner](https://confluence.jetbrains.com/pages/viewpage.action?pageId=74844955)
-* or even just [Command Line Runner](https://confluence.jetbrains.com/display/TCD10/Command+Line)
+To configure build project on TeamCity you could use [TeamCity plugin for .NET Core projects](https://github.com/JetBrains/teamcity-dotnet-plugin), like in the following [example](https://teamcity.jetbrains.com/viewType.html?buildTypeId=TeamCityPluginsByJetBrains_TeamCityVSTestTestAdapter_MS_Tests). See more about it [here](https://blog.jetbrains.com/teamcity/2016/11/teamcity-dotnet-core/). Also it is possible to use others TeamCity build runners like [Command Line Runner](https://confluence.jetbrains.com/display/TCD10/Command+Line)
 
 ## Links
 * [Test platform on GitHub](https://github.com/Microsoft/vstest)
