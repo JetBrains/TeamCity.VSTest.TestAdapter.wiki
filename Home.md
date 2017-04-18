@@ -30,6 +30,22 @@ The [project file](https://github.com/JetBrains/TeamCity.VSTest.TestAdapter/blob
 </Project>
 ```
 
+The [project file](https://github.com/JetBrains/TeamCity.VSTest.TestAdapter/blob/master/Samples/DevTeam.Tests/DevTeam.Tests.csproj) for a some other test engine could look like:
+
+```xml
+<Project Sdk="Microsoft.NET.Sdk">
+...
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="15.0.0" />
+    <PackageReference Include="DevTeam.TestAdapter" Version="..." />
+    <PackageReference Include="DevTeam.TestFramework" Version="..." />
+    <PackageReference Include="TeamCity.VSTest.TestAdapter" Version="..." />      
+  </ItemGroup>
+...
+</Project>
+```
+
+
 ## Links
 * [Test platform on GitHub](https://github.com/Microsoft/vstest)
 * [.NET Core command-line interface tools](https://docs.microsoft.com/en-us/dotnet/articles/core/tools/)
