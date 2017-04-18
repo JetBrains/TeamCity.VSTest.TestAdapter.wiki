@@ -63,7 +63,7 @@ after a build run, TeamCity shows a test results:
 
 ![](https://github.com/JetBrains/TeamCity.VSTest.TestAdapter/blob/master/Samples/MS.Tests/Docs/TeamCityTestsResult.png)
 
-See more about TeamCity plugin for .NET Core projects [here](https://blog.jetbrains.com/teamcity/2016/11/teamcity-dotnet-core/). Also it is possible to use others TeamCity build runners like [Command Line Runner](https://confluence.jetbrains.com/display/TCD10/Command+Line). 
+This .net project has two target platforms net45, netcoreapp1.0, that is why each test are running for boths framework and you can see several results per test. See more about TeamCity plugin for .NET Core projects [here](https://blog.jetbrains.com/teamcity/2016/11/teamcity-dotnet-core/). Also it is possible to use others TeamCity build runners like [Command Line Runner](https://confluence.jetbrains.com/display/TCD10/Command+Line). 
 
 ## Links
 * [Test platform on GitHub](https://github.com/Microsoft/vstest)
