@@ -46,7 +46,7 @@ Or the [project file](https://github.com/JetBrains/TeamCity.VSTest.TestAdapter/b
 ```
 
 To configure build project on TeamCity you could use [TeamCity plugin for .NET Core projects](https://github.com/JetBrains/teamcity-dotnet-plugin), like in the following [example](https://teamcity.jetbrains.com/viewType.html?buildTypeId=TeamCityPluginsByJetBrains_TeamCityVSTestTestAdapter_MS_Tests). See more about it [here](https://blog.jetbrains.com/teamcity/2016/11/teamcity-dotnet-core/). Also it is possible to use other TeamCity build runners like:
-* [MSBuild Build Runner](https://confluence.jetbrains.com/display/TCD10/MSBuild)
+* [MSBuild Runner](https://confluence.jetbrains.com/display/TCD10/MSBuild)
 * [Visual Studio Runner](https://confluence.jetbrains.com/pages/viewpage.action?pageId=74844955)
 * or even just [Command Line Runner](https://confluence.jetbrains.com/display/TCD10/Command+Line)
 
