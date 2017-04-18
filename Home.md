@@ -7,7 +7,7 @@ Microsoft has presented its [vision](https://docs.microsoft.com/en-us/dotnet/art
 * [xunit tests](https://www.nuget.org/packages/xunit.runner.visualstudio)
 * [or some other test engine](https://www.nuget.org/packages/DevTeam.TestAdapter)
 
-In few words, a test project should have as minimum the three additional package references:
+In few words, a test project should have as minimum three additional package references:
 * [Microsoft.NET.Test.Sdk](https://www.nuget.org/packages/Microsoft.NET.Test.Sdk/) - contains the MSbuild targets and properties for test projects and marks a project like a test project.
 * Test Framework - contains a set of attributes or something highlighting tests
 * Test Adapter - contains a test adapter which adapt selected test engine for the test platform.
