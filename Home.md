@@ -15,7 +15,7 @@ In few words, a test project should have as minimum the three additional package
 And that are enough to run tests locally or in on any CI, but it is better if CI provides 	
 desirable feedback and results of tests in an usable form like we mentioned before. To support a TeamCity integration JetBrains in its turn has provided another one [NuGet package](https://www.nuget.org/packages/TeamCity.VSTest.TestAdapter). It contains special logger wich integrates to the test platform and sends [text messages](https://confluence.jetbrains.com/display/TCD10/Build+Script+Interaction+with+TeamCity) to a TeamCity server. Thus to turn on an integration just add another one package reference to [TeamCity VSTest Adapter](https://www.nuget.org/packages/DevTeam.TestAdapter). To note this package does not impact on tests when they are running locally - only under TeamCity. For example the test project could be looks like:
 
-The project file for this test project looks like:
+The project file for a MS test project could look like:
 
 ```xml
 <Project Sdk="Microsoft.NET.Sdk">
