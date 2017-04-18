@@ -30,7 +30,7 @@ The [project file](https://github.com/JetBrains/TeamCity.VSTest.TestAdapter/blob
 </Project>
 ```
 
-The [project file](https://github.com/JetBrains/TeamCity.VSTest.TestAdapter/blob/master/Samples/DevTeam.Tests/DevTeam.Tests.csproj) for a some other test engine could look like:
+Or the [project file](https://github.com/JetBrains/TeamCity.VSTest.TestAdapter/blob/master/Samples/DevTeam.Tests/DevTeam.Tests.csproj) for a some other test engine:
 
 ```xml
 <Project Sdk="Microsoft.NET.Sdk">
