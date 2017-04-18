@@ -1,6 +1,36 @@
-# Welcome to the TeamCity.VSTest.TestAdapter wiki!
+# Test .net code with TeamCity
 
-## Useful links
+TeamCity provides a lot of capabilities when we are talking about running tests. And one of benefits is when somebody runs test and sees results of tests in an usable form, moreover the results could appear during the process of testing - the test time may be significant, so it is preferable to have a fast feedback. And what we have now?
+
+Microsoft has presented its [vision](https://docs.microsoft.com/en-us/dotnet/articles/core/testing/unit-testing-with-dotnet-test) on how a testing should looks like in .net. This approach works fine for all target frameworks as well as for multiple frameworks in one time. Which is even better so this is what it works for any test engine which has test adapter:
+* [MS tests](https://www.nuget.org/packages/MSTest.TestAdapter)
+* [xunit tests](https://www.nuget.org/packages/xunit.runner.visualstudio)
+* [or some other test engine](https://www.nuget.org/packages/DevTeam.TestAdapter)
+
+In few words, a test project should have as minimum the three additional package references:
+* [Microsoft.NET.Test.Sdk](https://www.nuget.org/packages/Microsoft.NET.Test.Sdk/) - contains the MSbuild targets and properties for test projects and marks a project like a test project.
+* Test Framework - contains a set of attributes or something highlighting tests
+* Test Adapter - contains a test adapter which adapt selected test engine for the test platform.
+
+And that are enough to run tests locally or in on any CI, but it is better if CI provides 	
+desirable feedback and results of tests in an usable form like we mentioned before. To support a TeamCity integration JetBrains in its turn has provided another one [NuGet package](https://www.nuget.org/packages/TeamCity.VSTest.TestAdapter). It contains special logger wich integrates to the test platform and sends [text messages](https://confluence.jetbrains.com/display/TCD10/Build+Script+Interaction+with+TeamCity) to a TeamCity server. Thus to turn on an integration just add another one package reference to [TeamCity VSTest Adapter](https://www.nuget.org/packages/DevTeam.TestAdapter). To note this package does not impact on tests when they are running locally - only under TeamCity. For example the test project could be looks like:
+
+The project file for this test project looks like:
+
+```xml
+<Project Sdk="Microsoft.NET.Sdk">
+...
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="15.0.0" />
+    <PackageReference Include="MSTest.TestAdapter" Version="..." />
+    <PackageReference Include="MSTest.TestFramework" Version="..." />
+    <PackageReference Include="TeamCity.VSTest.TestAdapter" Version="..." />    
+  </ItemGroup>
+...
+</Project>
+```
+
+## Links
 * [Project on GitHub](https://github.com/Microsoft/vstest)
 * [.NET Core command-line interface tools](https://docs.microsoft.com/en-us/dotnet/articles/core/tools/)
 * [How dotnet test works?](http://codito.in/how-dotnet-test-works/)
