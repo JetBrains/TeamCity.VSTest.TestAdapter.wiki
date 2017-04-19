@@ -13,6 +13,7 @@ In short, a test project needs to have three additional package references at le
 * [Microsoft.NET.Test.Sdk](https://www.nuget.org/packages/Microsoft.NET.Test.Sdk/), which contains the MSbuild targets and properties for test projects and marks a project as a test project.
 * Test Framework which contains a set of attributes or something highlighting tests
 * Test Adapter which contains a test adapter which allows running tests using the selected test engine inside the selected test platform.
+
 This should be enough to run tests locally or in on any CI, but it is better if CI provides immediate feedback and test results in a usable form as we mentioned before. 
 
 To support a TeamCity integration, JetBrains in its turn has provided the TeamCity.VSTest.TestAdapter [NuGet package](https://www.nuget.org/packages/TeamCity.VSTest.TestAdapter), containing a special logger which integrates with the test platform and sends [text messages](https://confluence.jetbrains.com/display/TCDL/Build+Script+Interaction+with+TeamCity) to a TeamCity server. 
