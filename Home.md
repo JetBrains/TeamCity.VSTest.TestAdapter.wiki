@@ -1,6 +1,6 @@
 # Test .net code with TeamCity
 
-TeamCity provides a lot of capabilities when we are talking about running tests. And one of benefits is when somebody runs test and sees results of tests in an usable form, moreover the results could appear during the process of testing - the test time may be significant, so it is preferable to have a fast feedback. And what we have now?
+TeamCity provides a lot of capabilities when we are talking about running tests. One of its of benefits is the ability to report test results in a usable form after the tests have finished. Moreover, TeamCity can report test results on-the-fly, while testing is in progress. Since the test time can be significant, it is preferable to have fast feedback. And what we have now?
 
 Microsoft has presented its [vision](https://docs.microsoft.com/en-us/dotnet/articles/core/testing/unit-testing-with-dotnet-test) on how a testing should looks like in .net. This approach works fine for all target frameworks as well as for multiple frameworks in one time. Which is even better so this is what it works for any test engine which has test adapter:
 * [MS tests](https://www.nuget.org/packages/MSTest.TestAdapter)
