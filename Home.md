@@ -22,6 +22,8 @@ To turn on the integration, add a package reference to [TeamCity VSTest Adapter]
 
 Here is an example of a project:
 
+![Visual Studio NuGet Dependencies](https://github.com/JetBrains/TeamCity.VSTest.TestAdapter/blob/master/Samples/MS.Tests/Docs/VsDependencies.png)
+
 The [project file](https://github.com/JetBrains/TeamCity.VSTest.TestAdapter/blob/master/Samples/MS.Tests/MS.Tests.csproj) for a MS test project can be as follows:
 
 ```xml
