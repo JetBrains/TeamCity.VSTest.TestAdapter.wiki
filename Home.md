@@ -76,7 +76,11 @@ This .net project has two target platforms, net45 and netcoreapp1.0, that is why
 
 Read more about TeamCity plugin for .NET Core projects [here](https://blog.jetbrains.com/teamcity/2016/11/teamcity-dotnet-core/). 
 
-It is also possible to use other TeamCity build runners like [Command Line Runner](https://confluence.jetbrains.com/display/TCDL/Command+Line). 
+It is also possible to use other TeamCity build runners like [Command Line Runner](https://confluence.jetbrains.com/display/TCDL/Command+Line).
+
+## Important notes
+
+* **Note that this package does not impact tests run locally, but only those run under TeamCity.** The TeamCity.VSTest.TestAdapter package looks for the environment variable TEAMCITY_VERSION to know whether it is running in a TeamCity environment and that it needs to send the TeamCity service messages to the TeamCity server.
 
 ## Links
 * [Test platform on GitHub](https://github.com/Microsoft/vstest)
